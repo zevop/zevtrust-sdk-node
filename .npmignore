@@ -1,0 +1,11 @@
+src/
+__tests__/
+tsconfig.json
+tsconfig.build.json
+tsup.config.ts
+.gitignore
+.DS_Store
+coverage/
+.env
+.env.*
+node_modules/
